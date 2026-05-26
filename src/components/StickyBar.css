@@ -1,0 +1,211 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #eeeeee;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 200px;
+}
+
+.sticky-bar {
+  width: 640px;
+  height: 82px;
+
+  background: linear-gradient(90deg, #374240 0%, #20262b 45%, #050505 100%);
+
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 38px;
+
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  z-index: 999;
+}
+
+.sticky-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.price-row h3 {
+  color: #ffffff;
+  font-size: 56px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.price-row span {
+  position: relative;
+
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 24px;
+  font-weight: 400;
+
+  display: inline-block;
+}
+
+.price-row span::after {
+  content: "";
+
+  position: absolute;
+  left: -5%;
+  top: 50%;
+
+  width: 110%;
+  height: 2px;
+
+  background: rgba(255, 255, 255, 0.45);
+
+  transform: rotate(-27deg);
+  transform-origin: center;
+}
+
+.sticky-left p {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: -2px;
+}
+
+.sticky-bar button {
+  width: 244px;
+  height: 54px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: rgb(247, 77, 19);
+  color: #ffffff;
+
+  font-size: 22px;
+  font-weight: 700;
+
+  font-family: "Poppins", sans-serif;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.sticky-bar button:hover {
+  background: rgb(220, 65, 15);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .sticky-bar {
+    width: 92%;
+    padding: 0 24px;
+  }
+
+  .price-row h3 {
+    font-size: 46px;
+  }
+
+  .price-row span {
+    font-size: 20px;
+  }
+
+  .sticky-bar button {
+    width: 210px;
+    height: 50px;
+    font-size: 18px;
+  }
+
+  .sticky-left p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 700px) {
+  .sticky-bar {
+    height: auto;
+    flex-direction: column;
+    gap: 12px;
+
+    padding: 16px 20px;
+    border-radius: 12px;
+  }
+
+  .sticky-left {
+    align-items: center;
+    text-align: center;
+  }
+
+  .price-row {
+    justify-content: center;
+  }
+
+  .price-row h3 {
+    font-size: 42px;
+  }
+
+  .sticky-left p {
+    font-size: 15px;
+  }
+
+  .sticky-bar button {
+    width: 100%;
+    height: 48px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sticky-bar {
+    width: 94%;
+    bottom: 10px;
+    padding: 14px;
+  }
+
+  .price-row h3 {
+    font-size: 36px;
+  }
+
+  .price-row span {
+    font-size: 18px;
+  }
+
+  .sticky-left p {
+    font-size: 14px;
+  }
+
+  .sticky-bar button {
+    font-size: 16px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 360px) {
+  .price-row h3 {
+    font-size: 32px;
+  }
+
+  .price-row span {
+    font-size: 16px;
+  }
+
+  .sticky-left p {
+    font-size: 13px;
+  }
+}

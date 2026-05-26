@@ -1,0 +1,122 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.why {
+  width: 100%;
+  background: #ead8cb;
+  padding: 70px 80px;
+}
+
+.why h2 {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 400;
+  color: #000;
+  margin-bottom: 50px;
+}
+
+.why h2 span {
+  font-weight: 700;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.why-card {
+  background: #efefef;
+  border: 1.5px solid #f57c00;
+  border-radius: 22px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: 0.3s ease;
+  min-height: 280px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+}
+
+.why-icon {
+  font-size: 62px;
+  color: #f57c00;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-icon {
+  position: relative;
+  width: 80px;
+  height: 60px;
+}
+
+.site-icon svg:first-child {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  font-size: 42px;
+}
+
+.site-icon svg:last-child {
+  position: absolute;
+  right: 0;
+  top: 0;
+  font-size: 44px;
+}
+
+.why-card h3 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.why-card p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: #333;
+}
+
+@media (max-width: 992px) {
+  .why {
+    padding: 60px 40px;
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .why h2 {
+    font-size: 36px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-card {
+    min-height: auto;
+  }
+}

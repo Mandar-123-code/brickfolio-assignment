@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.refund {
+  width: 100%;
+  min-height: 100vh;
+
+  background-image: url("/src/components/image.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 60px 20px;
+}
+
+.refund-content {
+  text-align: center;
+  max-width: 850px;
+}
+
+.refund-content h2 {
+  font-size: 72px;
+  font-weight: 800;
+  color: #000;
+  margin-bottom: 28px;
+  line-height: 1.1;
+}
+
+.refund-text {
+  font-size: 28px;
+  line-height: 1.7;
+  color: #111;
+  font-weight: 400;
+  margin-bottom: 35px;
+}
+
+.refund-text strong {
+  font-weight: 700;
+}
+
+.refund-box {
+  display: inline-block;
+  border: 3px solid #ff7a00;
+  color: #ff7a00;
+  padding: 18px 28px;
+  border-radius: 12px;
+
+  font-size: 34px;
+  font-weight: 700;
+
+  background: #fff;
+  margin-bottom: 28px;
+}
+
+.win-text {
+  font-size: 30px;
+  color: #222;
+  margin-bottom: 35px;
+}
+
+.refund-content button {
+  border: none;
+  outline: none;
+  background: #ff7a00;
+  color: #fff;
+
+  font-size: 34px;
+  font-weight: 700;
+
+  padding: 22px 45px;
+  border-radius: 12px;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.refund-content button:hover {
+  background: #e66e00;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 992px) {
+  .refund-content h2 {
+    font-size: 56px;
+  }
+
+  .refund-text {
+    font-size: 24px;
+  }
+
+  .refund-box {
+    font-size: 28px;
+  }
+
+  .refund-content button {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .refund {
+    min-height: auto;
+    padding: 80px 20px;
+  }
+
+  .refund-content h2 {
+    font-size: 42px;
+  }
+
+  .refund-text {
+    font-size: 20px;
+    line-height: 1.6;
+  }
+
+  .refund-box {
+    font-size: 22px;
+    padding: 15px 22px;
+  }
+
+  .win-text {
+    font-size: 24px;
+  }
+
+  .refund-content button {
+    width: 100%;
+    font-size: 24px;
+    padding: 18px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .refund-content h2 {
+    font-size: 34px;
+  }
+
+  .refund-text {
+    font-size: 17px;
+  }
+
+  .refund-box {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .win-text {
+    font-size: 20px;
+  }
+
+  .refund-content button {
+    font-size: 20px;
+  }
+}

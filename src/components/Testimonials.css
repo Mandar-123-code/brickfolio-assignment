@@ -1,0 +1,354 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.testimonials {
+  width: 100%;
+  background: #efefef;
+  padding: 80px 60px;
+  overflow: hidden;
+}
+
+.testimonial-wrapper {
+  width: 100%;
+  max-width: 1500px;
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 50px;
+
+  align-items: start;
+}
+
+.testimonial-left {
+  width: 100%;
+}
+
+.testimonial-left h2 {
+  font-size: 58px;
+  font-weight: 400;
+  color: #000;
+
+  margin-bottom: 35px;
+
+  line-height: 1.1;
+}
+
+.google-card {
+  width: 100%;
+  max-width: 400px;
+  min-height: 240px;
+
+  background: #ffffff;
+
+  border: 2px solid #d2c8c3;
+  border-radius: 22px;
+
+  padding: 24px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+}
+
+.rating-section h3 {
+  font-size: 64px;
+  line-height: 1;
+
+  color: #4a86f7;
+
+  font-weight: 600;
+
+  margin-bottom: 14px;
+}
+
+.stars {
+  display: flex;
+  gap: 3px;
+
+  color: #f4c400;
+
+  font-size: 28px;
+}
+
+.google-section {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.google-section h4 {
+  font-size: 28px;
+  color: #666;
+
+  font-weight: 600;
+}
+
+.google-section p {
+  font-size: 13px;
+  color: #777;
+}
+
+.google-logo {
+  font-size: 68px;
+  font-weight: 700;
+
+  line-height: 1;
+
+  margin-top: 12px;
+}
+
+.testimonial-grid {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+}
+
+.testimonial-card {
+  background: #f5f1ef;
+
+  border: 1.5px solid #d2c8c3;
+
+  border-radius: 26px;
+
+  padding: 28px 24px;
+
+  min-height: 430px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  transition: 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.review-text {
+  font-size: 17px;
+  line-height: 1.9;
+
+  color: #111;
+
+  text-align: center;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-top: 28px;
+}
+
+.user-info img {
+  width: 54px;
+  height: 54px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+}
+
+.user-info h4 {
+  font-size: 18px;
+  font-weight: 500;
+
+  color: #222;
+
+  margin-bottom: 4px;
+}
+
+.review-stars {
+  display: flex;
+  gap: 3px;
+
+  color: #f4c400;
+
+  font-size: 16px;
+}
+
+@media (max-width: 1400px) {
+  .testimonial-wrapper {
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+  }
+
+  .testimonial-grid {
+    gap: 24px;
+  }
+
+  .testimonial-card {
+    min-height: 410px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .testimonials {
+    padding: 70px 40px;
+  }
+
+  .testimonial-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+  }
+
+  .testimonial-left h2 {
+    font-size: 52px;
+  }
+
+  .testimonial-grid {
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 992px) {
+  .testimonial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonial-card {
+    min-height: 390px;
+  }
+
+  .review-text {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials {
+    padding: 60px 22px;
+  }
+
+  .testimonial-left h2 {
+    font-size: 42px;
+  }
+
+  .google-card {
+    max-width: 100%;
+    min-height: auto;
+
+    padding: 22px;
+  }
+
+  .rating-section h3 {
+    font-size: 54px;
+  }
+
+  .stars {
+    font-size: 24px;
+  }
+
+  .google-logo {
+    font-size: 58px;
+  }
+
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .testimonial-card {
+    min-height: auto;
+    padding: 24px 20px;
+  }
+
+  .review-text {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .user-info h4 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonials {
+    padding: 50px 16px;
+  }
+
+  .testimonial-left h2 {
+    font-size: 34px;
+  }
+
+  .google-card {
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    gap: 24px;
+
+    padding: 24px 18px;
+  }
+
+  .rating-section h3 {
+    font-size: 48px;
+  }
+
+  .stars {
+    justify-content: center;
+  }
+
+  .google-section h4 {
+    font-size: 24px;
+  }
+
+  .google-section p {
+    font-size: 14px;
+  }
+
+  .google-logo {
+    font-size: 52px;
+  }
+
+  .testimonial-card {
+    border-radius: 22px;
+  }
+
+  .review-text {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .user-info {
+    gap: 12px;
+  }
+
+  .user-info img {
+    width: 48px;
+    height: 48px;
+  }
+}

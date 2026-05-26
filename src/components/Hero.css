@@ -1,0 +1,164 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  background: rgb(242, 242, 242);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 80px;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  left: -120px;
+  width: 500px;
+  height: 500px;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.03),
+    rgba(255, 255, 255, 0)
+  );
+  transform: rotate(25deg);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: -180px;
+  left: 150px;
+  width: 700px;
+  height: 700px;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.02),
+    rgba(255, 255, 255, 0)
+  );
+  transform: rotate(20deg);
+}
+
+.hero-left {
+  width: 52%;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: 35px;
+  line-height: 1.28;
+  font-weight: 600;
+  color: #111111;
+  letter-spacing: -1px;
+}
+strong {
+  font-weight: lighter;
+}
+
+.hero-title span {
+  color: #ff7a00;
+  font-weight: 700;
+}
+
+.hero-description {
+  margin-top: 42px;
+  font-size: 24px;
+  line-height: 1.8;
+  color: #222;
+  max-width: 780px;
+  font-weight: 400;
+}
+
+.hero-description strong {
+  font-weight: 700;
+  color: #111;
+}
+
+.hero-btn {
+  margin-top: 42px;
+  background: #ff7a00;
+  color: white;
+  border: none;
+  padding: 22px 42px;
+  border-radius: 18px;
+  font-size: 28px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 18px rgba(255, 122, 0, 0.25);
+}
+
+.hero-btn:hover {
+  background: #eb7000;
+  transform: translateY(-2px);
+}
+
+.hero-right {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  margin-bottom: 3px;
+  margin-right: 3px;
+  mix-blend-mode: multiply;
+  border: none;
+  border-radius: 100%;
+  border-color: rgb(242, 242, 242);
+}
+
+@media (max-width: 1200px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 30px;
+  }
+
+  .hero-left {
+    width: 100%;
+  }
+
+  .hero-right {
+    width: 100%;
+    margin-top: 50px;
+  }
+
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .hero-description {
+    font-size: 20px;
+    max-width: 100%;
+  }
+
+  .hero-image-wrapper {
+    width: 420px;
+    height: 420px;
+  }
+
+  .outer-ring {
+    width: 430px;
+    height: 430px;
+  }
+
+  .image-circle {
+    width: 360px;
+    height: 360px;
+  }
+}

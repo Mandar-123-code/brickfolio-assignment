@@ -1,0 +1,342 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #ffffff;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.faq-container {
+  width: 100%;
+  max-width: 907px;
+
+  min-height: 341px;
+
+  background: rgb(255, 232, 216);
+
+  border-radius: 18px;
+
+  margin: 24px auto;
+
+  display: flex;
+
+  overflow: hidden;
+}
+
+.faq-left {
+  width: 422px;
+
+  background: #ff7a00;
+
+  border-radius: 18px;
+
+  padding: 34px 28px;
+
+  color: #ffffff;
+
+  flex-shrink: 0;
+}
+
+.faq-left h2 {
+  font-size: 27px;
+  line-height: 1.1;
+
+  font-weight: 800;
+
+  margin-bottom: 18px;
+}
+
+.faq-left p {
+  width: 100%;
+  max-width: 330px;
+
+  font-size: 16px;
+  line-height: 1.45;
+
+  font-weight: 400;
+
+  margin-bottom: 30px;
+}
+
+.faq-left button {
+  width: 245px;
+  height: 54px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  color: #000000;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  font-family: "Poppins", sans-serif;
+
+  transition: 0.3s ease;
+}
+
+.faq-left button:hover {
+  transform: translateY(-2px);
+}
+
+.faq-right {
+  flex: 1;
+
+  padding: 22px 24px;
+}
+
+.faq-right h2 {
+  font-size: 24px;
+  font-weight: 800;
+
+  color: #000000;
+
+  margin-bottom: 18px;
+}
+
+.faq-item {
+  background: #efefef;
+
+  border: 1px solid #d8d8d8;
+
+  border-radius: 6px;
+
+  margin-bottom: 14px;
+
+  overflow: hidden;
+}
+
+.faq-item summary {
+  list-style: none;
+
+  min-height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 14px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #222222;
+
+  cursor: pointer;
+
+  position: relative;
+
+  gap: 12px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "⌄";
+
+  font-size: 16px;
+
+  color: #555555;
+
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: "⌃";
+}
+
+.faq-item p {
+  padding: 0 14px 14px 14px;
+
+  font-size: 13px;
+  line-height: 1.5;
+
+  color: #555555;
+
+  width: 95%;
+}
+
+.faq-item.active {
+  padding-top: 6px;
+  background-color: white;
+}
+
+@media (max-width: 992px) {
+  .faq-container {
+    max-width: 95%;
+
+    flex-direction: column;
+  }
+
+  .faq-left {
+    width: 100%;
+
+    border-radius: 18px 18px 0 0;
+  }
+
+  .faq-right {
+    width: 100%;
+  }
+
+  .faq-left p {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .faq-container {
+    margin: 20px auto;
+  }
+
+  .faq-left {
+    padding: 30px 22px;
+  }
+
+  .faq-left h2 {
+    font-size: 24px;
+  }
+
+  .faq-left p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .faq-left button {
+    width: 220px;
+    height: 50px;
+
+    font-size: 18px;
+  }
+
+  .faq-right {
+    padding: 20px;
+  }
+
+  .faq-right h2 {
+    font-size: 22px;
+  }
+
+  .faq-item summary {
+    font-size: 13px;
+    line-height: 1.5;
+
+    padding: 12px;
+  }
+
+  .faq-item p {
+    font-size: 12px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .faq-container {
+    width: 94%;
+
+    border-radius: 16px;
+  }
+
+  .faq-left {
+    padding: 26px 18px;
+
+    border-radius: 16px 16px 0 0;
+  }
+
+  .faq-left h2 {
+    font-size: 21px;
+    line-height: 1.25;
+  }
+
+  .faq-left p {
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin-bottom: 24px;
+  }
+
+  .faq-left button {
+    width: 100%;
+    height: 48px;
+
+    font-size: 17px;
+
+    border-radius: 10px;
+  }
+
+  .faq-right {
+    padding: 18px 16px;
+  }
+
+  .faq-right h2 {
+    font-size: 20px;
+
+    margin-bottom: 16px;
+  }
+
+  .faq-item {
+    margin-bottom: 12px;
+  }
+
+  .faq-item summary {
+    font-size: 12px;
+
+    min-height: auto;
+
+    padding: 12px 10px;
+
+    line-height: 1.5;
+  }
+
+  .faq-item summary::after {
+    font-size: 14px;
+  }
+
+  .faq-item p {
+    font-size: 11px;
+
+    line-height: 1.6;
+
+    padding: 0 10px 12px 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .faq-left h2 {
+    font-size: 19px;
+  }
+
+  .faq-left p {
+    font-size: 13px;
+  }
+
+  .faq-left button {
+    font-size: 15px;
+    height: 46px;
+  }
+
+  .faq-right h2 {
+    font-size: 18px;
+  }
+
+  .faq-item summary {
+    font-size: 11px;
+  }
+
+  .faq-item p {
+    font-size: 10px;
+  }
+}
